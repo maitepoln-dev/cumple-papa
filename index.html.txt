@@ -70,7 +70,7 @@
       <img src="assets/copa.png" alt="Copa del Mundo" class="sprite-copa" />
       <div class="carta-box">
         <p id="mensaje-cumple" class="carta-texto">
-          ¡Feliz cumpleaños, Pa! Gracias por estar siempre, por compartir tantos momentos y por hacer que cada día valga la pena. ¡Hoy se festeja a lo campeón!
+          ¡Feliz cumpleaños, Pa! Gracias por todo! Te amamos ❤️❤️❤️❤️❤️ 
         </p>
       </div>
       <button id="btn-reiniciar" class="btn-arcade secundario">JUGAR DE NUEVO</button>
